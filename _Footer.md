@@ -1,0 +1,1 @@
+Assine agora e ganhe 20% de desconto!
